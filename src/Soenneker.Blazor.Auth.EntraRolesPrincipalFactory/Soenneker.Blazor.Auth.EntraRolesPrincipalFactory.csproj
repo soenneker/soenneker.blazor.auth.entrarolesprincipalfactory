@@ -48,9 +48,9 @@
 
     <ItemGroup>
         <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Authentication" Version="11.0.1" />
-        <PackageReference Include="Soenneker.Extensions.IIdentity" Version="11.0.581" />
+        <PackageReference Include="Soenneker.Extensions.IIdentity" Version="11.0.582" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.141" PrivateAssets="all" />
+        <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.142" PrivateAssets="all" />
     </ItemGroup>
 </Project>
